@@ -1,0 +1,19 @@
+# Compiled class files
+bin/
+*.class
+
+# SQLite Database files
+db/students.db
+*.db
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE configs
+.idea/
+.vscode/
+*.iml
+*.project
+*.classpath
+*.settings/
